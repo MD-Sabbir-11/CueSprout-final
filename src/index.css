@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  
+  --color-primary: #38EFA2;
+  --color-secondary: #22C7F8;
+  --color-bg-slate: #0F172A;
+  --color-card-slate: rgba(15, 23, 42, 0.8);
+}
+
+/* Custom Scrollbar Styles */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0F172A;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1E293B;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* Custom styles for animations, backgrounds */
+.hero-gradient {
+  background: radial-gradient(circle at top right, rgba(56, 239, 162, 0.12) 0%, transparent 65%),
+              radial-gradient(circle at bottom left, rgba(34, 199, 248, 0.12) 0%, transparent 65%);
+}
+
+.brand-gradient {
+  background: linear-gradient(135deg, #22C7F8 0%, #38EFA2 100%);
+}
+
+.glass-card {
+  background-color: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(51, 65, 85, 0.4);
+}
+
+.glass-card:hover {
+  border-color: rgba(56, 239, 162, 0.3);
+  box-shadow: 0 0 20px rgba(56, 239, 162, 0.08);
+}
+
+/* Shimmer animation for loading states */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.shimmer {
+  background: linear-gradient(90deg, #1e293b 25%, #334155 50%, #1e293b 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite linear;
+}

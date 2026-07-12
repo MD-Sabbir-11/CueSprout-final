@@ -1,0 +1,6 @@
+{
+  "name": "CueSprout",
+  "description": "Never Miss a Moment - A premium, elegant Birthday Reminder application integrated with Google Calendar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
